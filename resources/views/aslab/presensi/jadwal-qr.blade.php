@@ -53,7 +53,7 @@
             <ul class="space-y-2 text-xs font-bold text-slate-600 uppercase tracking-wide leading-relaxed">
                 <li class="flex gap-3">
                     <span class="w-5 h-5 rounded-full bg-[#001f3f] text-white flex items-center justify-center text-[10px] flex-shrink-0">1</span>
-                    Buka Aplikasi Lab-RPL dan Login
+                    Buka Aplikasi Lab-AI dan Login
                 </li>
                 <li class="flex gap-3">
                     <span class="w-5 h-5 rounded-full bg-[#001f3f] text-white flex items-center justify-center text-[10px] flex-shrink-0">2</span>

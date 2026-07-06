@@ -4,11 +4,11 @@
     <div class="h-20 flex items-center px-6 border-b border-zinc-100 bg-white">
         <a href="{{ route('admin.dashboard') }}" class="flex items-center gap-4 group">
             <div class="flex-shrink-0">
-                <img src="{{ asset('image/logo-RPL.jpg') }}" alt="Logo RPL"
+                <img src="{{ asset('image/logo-ai.png') }}" alt="Logo AI"
                     class="h-10 w-auto object-contain transition-transform duration-500 group-hover:rotate-[5deg]">
             </div>
             <div class="flex items-center gap-3">
-                <span class="font-black text-lg text-zinc-900 tracking-tighter uppercase leading-none">LabRPL</span>
+                <span class="font-black text-lg text-zinc-900 tracking-tighter uppercase leading-none">Laboratorium Kecerdasan Buatan</span>
                 {{-- <div class="h-5 w-[1px] bg-zinc-200 rotate-[15deg]"></div> --}}
                 <span class="text-sm font-bold text-zinc-400 tracking-tight leading-none">Admin<span
                         class="font-medium text-zinc-300">Panel</span></span>

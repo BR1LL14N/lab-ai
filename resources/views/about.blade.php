@@ -12,12 +12,12 @@
                 </div>
                 <h1
                     class="text-balance text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] tracking-tight text-black">
-                    Mengenal <span class="text-[#1a4fa0]">Lab. Rekayasa Perangkat Lunak</span>
+                    Mengenal <span class="text-[#1a4fa0]">Laboratorium Kecerdasan Buatan</span>
                 </h1>
                 <p class="text-lg text-slate-600 max-w-prose leading-relaxed">
-                    Pusat pembelajaran yang berfokus pada pengampuan praktikum Pemrograman Terstruktur, Struktur Data, dan
-                    Basis Data. Kami berdedikasi untuk membekali mahasiswa dengan keahlian fundamental dalam rekayasa
-                    perangkat lunak demi mencetak tenaga ahli informatika yang kompeten.
+                    Pusat pembelajaran yang berfokus pada pengampuan praktikum Pemrograman Berorientasi Objek dan
+                    Struktur Data. Kami berdedikasi untuk membekali mahasiswa dengan keahlian fundamental dalam kecerdasan
+                    buatan demi mencetak tenaga ahli informatika yang kompeten.
                 </p>
                 <div class="flex flex-wrap items-center justify-center gap-4 mt-2">
                     <a href="#visi-misi"
@@ -155,8 +155,7 @@
                     </div>
                     <h3 class="text-2xl font-bold text-slate-900 mb-4">Visi</h3>
                     <p class="text-slate-600 leading-relaxed text-lg italic">
-                        "Menjadi laboratorium unggulan dalam pembentukan kemampuan fundamental rekayasa perangkat lunak
-                        melalui penguasaan algoritma dan basis data yang kompetitif bagi mahasiswa ITATS."
+                        "Menjadi laboratorium unggulan dalam pengembangan model prediktif saraf tiruan (deep learning), optimasi digitalisasi industri, dan penerapan AI pada data medis bagi mahasiswa ITATS."
                     </p>
                 </div>
 
@@ -172,20 +171,20 @@
                         <li class="flex gap-4">
                             <span
                                 class="w-6 h-6 rounded-full bg-indigo-100 text-[#1a4fa0] text-xs flex-shrink-0 flex items-center justify-center font-bold mt-1">1</span>
-                            <p>Menyelenggarakan praktikum Pemrograman Terstruktur, Struktur Data, dan Basis Data yang
-                                berkualitas.</p>
+                            <p>Menyelenggarakan praktikum Pemrograman Berorientasi Objek dan Struktur Data yang
+                                terintegrasi dengan kecerdasan buatan.</p>
                         </li>
                         <li class="flex gap-4">
                             <span
                                 class="w-6 h-6 rounded-full bg-indigo-100 text-[#1a4fa0] text-xs flex-shrink-0 flex items-center justify-center font-bold mt-1">2</span>
-                            <p>Membekali mahasiswa dengan kemampuan logika pemrograman yang kuat, optimasi struktur data,
-                                dan manajemen data yang efektif.</p>
+                            <p>Membekali mahasiswa dengan kemampuan logika pemrograman, Natural Language Processing (NLP),
+                                dan Computer Vision.</p>
                         </li>
                         <li class="flex gap-4">
                             <span
                                 class="w-6 h-6 rounded-full bg-indigo-100 text-[#1a4fa0] text-xs flex-shrink-0 flex items-center justify-center font-bold mt-1">3</span>
-                            <p>Mencetak praktikan yang kompeten dan siap menghadapi tantangan pengembangan sistem di tingkat
-                                lanjut maupun industri.</p>
+                            <p>Mencetak praktikan yang kompeten dan siap menghadapi tantangan implementasi sistem AI di bidang
+                                medis maupun industri.</p>
                         </li>
                     </ul>
                 </div>
@@ -200,7 +199,7 @@
                         <h4 class="text-[#00c6ff] font-bold tracking-widest uppercase text-sm mb-4">Lingkungan Kerja</h4>
                         <h2 class="text-4xl font-extrabold mb-8 italic">Pusat Teknologi Terintegrasi</h2>
                         <div class="space-y-6 text-slate-400 leading-relaxed text-lg">
-                            <p>Lab RPL ITATS menyediakan ruang kolaboratif yang dirancang untuk merangsang kreativitas dan
+                            <p>Laboratorium Kecerdasan Buatan ITATS menyediakan ruang kolaboratif yang dirancang untuk merangsang kreativitas dan
                                 fokus dalam pengembangan kode program.</p>
                             <p>Dilengkapi dengan infrastruktur modern, workstation berperforma tinggi, dan akses ke berbagai
                                 framework pengembangan terkini untuk mendukung eksplorasi teknologi tanpa batas.</p>
@@ -209,7 +208,7 @@
                             <div class="flex -space-x-4">
                                 <div
                                     class="w-12 h-12 rounded-full border-4 border-slate-900 bg-white shadow-lg overflow-hidden flex items-center justify-center">
-                                    <img src="{{ asset('image/rplmini.png') }}" class="w-7">
+                                    <img src="{{ asset('image/logo-ai.png') }}" class="w-7">
                                 </div>
                                 <div
                                     class="w-12 h-12 rounded-full border-4 border-slate-900 bg-slate-800 flex items-center justify-center text-xs font-bold text-white">
@@ -260,12 +259,12 @@
                     <a href="https://instagram.com/lbp.itats" target="_blank"
                         class="group px-8 py-3 rounded-xl bg-slate-900 text-white font-bold hover:bg-black transition-all shadow-xl hover:-translate-y-1 flex items-center gap-2">
                         <i class="fab fa-instagram text-xl text-pink-500"></i>
-                        Instagram Lab RPL ITATS
+                        Instagram Laboratorium Kecerdasan Buatan ITATS
                     </a>
-                    <a href="mailto:lab.basprog@itats.ac.id"
+                    <a href="mailto:lab.AI@itats.ac.id"
                         class="px-8 py-3 rounded-xl bg-white text-slate-900 border-2 border-slate-200 font-bold hover:bg-slate-50 transition-all shadow-sm hover:-translate-y-1 flex items-center gap-2">
                         <i class="fas fa-envelope text-xl text-blue-500"></i>
-                        Email Lab RPL
+                        Email Laboratorium Kecerdasan Buatan
                     </a>
                 </div>
             </div>

@@ -4,14 +4,14 @@
             <!-- Branding -->
             <div class="col-span-1 md:col-span-1">
                 <div class="flex items-center gap-3 mb-6">
-                    <img src="{{ asset('image/logo-RPL.jpg') }}" alt="LabRPL Logo" class="w-12 h-12 object-contain">
+                    <img src="{{ asset('image/logo-ai.png') }}" alt="Laboratorium Kecerdasan Buatan Logo" class="w-12 h-12 object-contain">
                     <div class="flex flex-col">
-                        <h3 class="font-extrabold text-slate-900 leading-tight">LAB RPL ITATS</h3>
+                        <h3 class="font-extrabold text-slate-900 leading-tight">Laboratorium Kecerdasan Buatan ITATS</h3>
                         <span class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Informatika</span>
                     </div>
                 </div>
                 <p class="leading-relaxed text-slate-500 font-medium italic">
-                    Pusat riset dan pembelajaran Rekayasa Perangkat Lunak - Institut Teknologi Adhi Tama Surabaya.
+                    Pusat riset dan pembelajaran Kecerdasan Buatan - Institut Teknologi Adhi Tama Surabaya.
                 </p>
             </div>
 
@@ -76,7 +76,7 @@
 
         <div
             class="border-t border-slate-100 pt-10 flex flex-col md:flex-row justify-between items-center gap-6 text-[11px] font-bold text-slate-400 tracking-wider">
-            <p>&copy; {{ date('Y') }} LAB RPL ITATS. ALL RIGHTS RESERVED.</p>
+            <p>&copy; {{ date('Y') }} Laboratorium Kecerdasan Buatan ITATS. ALL RIGHTS RESERVED.</p>
             <div class="flex gap-6 uppercase">
                 <a href="#" class="hover:text-primary transition-colors">Privacy Policy</a>
                 <a href="#" class="hover:text-primary transition-colors">Terms of Service</a>

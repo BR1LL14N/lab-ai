@@ -14,11 +14,11 @@
                     }
                 @endphp
                 <a href="{{ $logoUrl }}" class="flex items-center gap-2 sm:gap-3">
-                    <img src="{{ asset('image/rplmini.png') }}" alt="LabRPL Logo"
+                    <img src="{{ asset('image/logo-ai.png') }}" alt="Laboratorium Kecerdasan Buatan Logo"
                         class="w-7 h-7 sm:w-9 sm:h-9 object-contain">
                     <div class="flex flex-col">
                         <span class="font-bold text-base sm:text-lg leading-tight text-slate-900 tracking-tight">Lab
-                            RPL</span>
+                            AI</span>
                         <span class="text-[10px] sm:text-xs font-medium text-slate-500 uppercase tracking-widest">
                             @if (Auth::user()->role && Auth::user()->role->name === 'Praktikan')
                                 Praktikan

@@ -53,9 +53,8 @@ class WelcomeController extends Controller
         // Hierarchy ordering
         $hierarchy = [
             'Koordinator Laboratorium',
-            'Koordinator Praktikum Pemrograman Terstruktur',
+            'Koordinator Praktikum Pemrograman Berorientasi Objek',
             'Koordinator Praktikum Struktur Data',
-            'Koordinator Praktikum Basis Data',
             'Sekretaris',
             'Bendahara',
             'Admin',
@@ -81,12 +80,10 @@ class WelcomeController extends Controller
             })
             ->get();
 
-        // Hierarchy ordering
         $hierarchy = [
             'Koordinator Laboratorium',
-            'Koordinator Praktikum Pemrograman Terstruktur',
+            'Koordinator Praktikum Pemrograman Berorientasi Objek',
             'Koordinator Praktikum Struktur Data',
-            'Koordinator Praktikum Basis Data',
             'Sekretaris',
             'Bendahara',
             'Admin',

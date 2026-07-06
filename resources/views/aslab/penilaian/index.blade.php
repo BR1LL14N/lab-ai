@@ -55,7 +55,7 @@
                                 <div class="w-px h-6 bg-zinc-100 group-hover:bg-zinc-200 transition-colors"></div>
                                 <div class="flex flex-col">
                                     <span class="text-[8px] font-bold text-zinc-400 uppercase tracking-widest">Ruangan</span>
-                                    <span class="text-[10px] font-black text-zinc-700 uppercase tracking-tight">{{ $jadwal->ruangan ?? 'LAB RPL' }}</span>
+                                    <span class="text-[10px] font-black text-zinc-700 uppercase tracking-tight">{{ $jadwal->ruangan ?? 'Laboratorium Kecerdasan Buatan' }}</span>
                                 </div>
                             </div>
                         </div>

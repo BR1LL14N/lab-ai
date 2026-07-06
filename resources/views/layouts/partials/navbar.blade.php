@@ -129,7 +129,7 @@
                     <div class="px-4 py-3 mb-2 rounded-xl bg-zinc-50/50">
                         <p class="text-[10px] font-black text-zinc-400 uppercase tracking-[0.2em] mb-1">AKUN SAYA</p>
                         <p class="text-sm font-black text-zinc-900 truncate tracking-tight lowercase">
-                            {{ $user->email ?? 'unknown@labrpl.com' }}</p>
+                            {{ $user->email ?? 'unknown@labai.com' }}</p>
                     </div>
 
                     <div class="space-y-1">

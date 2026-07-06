@@ -7,7 +7,7 @@
         <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
             <div>
                 <h1 class="text-2xl font-bold tracking-tight text-zinc-900">Daftar Tamu Lab</h1>
-                <p class="text-sm text-zinc-500 mt-1">Pantau seluruh record check-in dan checkout pengunjung Lab RPL.</p>
+                <p class="text-sm text-zinc-500 mt-1">Pantau seluruh record check-in dan checkout pengunjung Laboratorium Kecerdasan Buatan.</p>
             </div>
             <div class="flex items-center gap-2 text-xs font-medium text-zinc-500">
                 <a href="{{ route('admin.dashboard') }}" class="hover:text-zinc-900 transition-colors">Home</a>

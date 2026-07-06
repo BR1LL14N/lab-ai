@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $kegiatan->judul . ' — Lab RPL ITATS')
+@section('title', $kegiatan->judul . ' — Laboratorium Kecerdasan Buatan ITATS')
 @section('meta_description', \Illuminate\Support\Str::limit(strip_tags($kegiatan->konten), 160))
 @section('meta_type', 'article')
 @if($kegiatan->gambar)
@@ -175,7 +175,7 @@
                                 <h3 class="text-xl font-bold mb-4 leading-tight text-white">Ingin mengikuti agenda Lab
                                     selanjutnya?</h3>
                                 <p class="text-blue-100 text-sm mb-8 leading-relaxed">
-                                    Pantau terus halaman ini dan Portal Praktikan untuk update event menarik di Lab RPL
+                                    Pantau terus halaman ini dan Portal Praktikan untuk update event menarik di Laboratorium Kecerdasan Buatan
                                     ITATS.
                                 </p>
                                 @guest
@@ -238,9 +238,9 @@
                             <h4 class="text-sm font-bold text-slate-900 mb-2">Pusat Informasi</h4>
                             <p class="text-[13px] text-slate-500 mb-4">Ingin berkolaborasi atau bertanya seputar kegiatan
                                 kami?</p>
-                            <a href="mailto:labrpl.itats@gmail.com"
+                            <a href="mailto:labai.itats@gmail.com"
                                 class="text-sm font-bold text-blue-600 hover:underline flex items-center gap-2">
-                                <i class="far fa-envelope"></i> labrpl.itats@gmail.com
+                                <i class="far fa-envelope"></i> labai.itats@gmail.com
                             </a>
                         </div>
                     </div>

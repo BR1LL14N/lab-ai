@@ -51,7 +51,7 @@
                         <tr>
                             <th class="px-6 align-middle font-medium text-zinc-500 w-12 text-center">NO</th>
                             <th class="px-6 align-middle font-medium text-zinc-500">NPM</th>
-                            <th class="px-6 align-middle font-medium text-zinc-500">NAMA ASLAB</th>
+                            <th class="px-6 align-middle font-medium text-zinc-500">NAMA</th>
                             <th class="px-6 align-middle font-medium text-zinc-500">JABATAN</th>
                             <th class="px-6 align-middle font-medium text-zinc-500 text-center">STATUS</th>
                             <th class="px-6 align-middle font-medium text-zinc-500 text-right">AKSI</th>
@@ -66,14 +66,9 @@
                                     <div class="flex items-center gap-3">
                                         <div
                                             class="h-9 w-9 rounded-full bg-zinc-100 border border-zinc-200 flex items-center justify-center overflow-hidden flex-shrink-0">
-                                            @if ($aslab->profile_picture)
-                                                <img src="{{ asset('storage/' . $aslab->profile_picture) }}"
-                                                    class="h-full w-full object-cover">
-                                            @else
-                                                <span class="text-xs font-medium text-zinc-500 uppercase">
-                                                    {{ substr($aslab->name, 0, 2) }}
-                                                </span>
-                                            @endif
+                                            <img src="{{ $aslab->profile_picture ? asset('storage/' . $aslab->profile_picture) : 'https://ui-avatars.com/api/?name='.urlencode($aslab->name).'&background=f4f4f5&color=71717a&size=100' }}"
+                                                onerror="this.src='https://ui-avatars.com/api/?name={{ urlencode($aslab->name) }}&background=f4f4f5&color=71717a&size=100'"
+                                                class="h-full w-full object-cover">
                                         </div>
                                         <div class="flex flex-col">
                                             <span class="font-medium text-zinc-900">{{ $aslab->name }}</span>

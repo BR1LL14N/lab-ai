@@ -12,7 +12,7 @@
                 </div>
                 <div class="space-y-2">
                     <h1 class="text-2xl font-black text-slate-900 uppercase tracking-tight">{{ $message }}</h1>
-                    <p class="text-slate-500 font-medium">QR Code ini resmi dari Sistem Informasi Lab RPL ITATS</p>
+                    <p class="text-slate-500 font-medium">QR Code ini resmi dari Sistem Informasi Laboratorium Kecerdasan Buatan ITATS</p>
                 </div>
                 
                 <div class="bg-slate-50 rounded-2xl p-6 text-left space-y-4 border border-slate-100">
@@ -48,7 +48,7 @@
         </div>
         
         <div class="bg-slate-900 p-4 text-center">
-            <p class="text-[10px] font-bold text-white/50 uppercase tracking-widest">Lab RPL ITATS &copy; {{ date('Y') }}</p>
+            <p class="text-[10px] font-bold text-white/50 uppercase tracking-widest">Laboratorium Kecerdasan Buatan ITATS &copy; {{ date('Y') }}</p>
         </div>
     </div>
 </div>

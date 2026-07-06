@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lupa Password - LabRPL ITATS</title>
+    <title>Lupa Password - Laboratorium Kecerdasan Buatan ITATS</title>
     <!-- Font Inter -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
         rel="stylesheet">
@@ -21,7 +21,7 @@
     <!-- Header Section -->
     <div class="text-center mb-8">
         <div class="mb-6 flex justify-center">
-            <img src="{{ asset('image/logo-RPL.jpg') }}" class="h-24 w-auto object-contain" alt="Logo">
+            <img src="{{ asset('image/logo-ai.png') }}" class="h-24 w-auto object-contain" alt="Logo">
         </div>
         <h1 class="text-2xl font-bold tracking-tight text-zinc-900">Lupa Password?</h1>
         <p class="text-sm text-zinc-500 mt-2 max-w-sm mx-auto">Masukkan email yang terdaftar untuk menerima link reset
@@ -85,7 +85,7 @@
     </div>
 
     <p class="text-center text-[11px] font-bold text-zinc-300 uppercase tracking-[0.2em] mt-12 mb-4">
-        &copy; {{ date('Y') }} LabRPL TEKNIK INFORMATIKA ITATS
+        &copy; {{ date('Y') }} Laboratorium Kecerdasan Buatan TEKNIK INFORMATIKA ITATS
     </p>
 
 </body>

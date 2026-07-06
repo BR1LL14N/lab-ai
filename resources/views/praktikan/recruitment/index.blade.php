@@ -7,7 +7,7 @@
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
                 <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Rekrutmen Aslab</h1>
-                <p class="text-slate-500 mt-1 text-sm">Bergabunglah menjadi bagian dari tim asisten Laboratorium RPL.</p>
+                <p class="text-slate-500 mt-1 text-sm">Bergabunglah menjadi bagian dari tim asisten Laboratorium AI.</p>
             </div>
         </div>
 

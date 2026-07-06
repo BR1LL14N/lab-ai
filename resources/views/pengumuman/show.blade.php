@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $pengumuman->judul . ' — Lab RPL ITATS')
+@section('title', $pengumuman->judul . ' — Laboratorium Kecerdasan Buatan ITATS')
 @section('meta_description', \Illuminate\Support\Str::limit(strip_tags($pengumuman->konten), 160))
 @section('meta_type', 'article')
 @if($pengumuman->gambar)
@@ -244,9 +244,9 @@
                         <div class="mt-12 p-6 rounded-2xl bg-slate-50 border border-slate-100 shadow-sm">
                             <h4 class="text-sm font-bold text-slate-900 mb-2">Pusat Bantuan</h4>
                             <p class="text-[13px] text-slate-500 mb-4">Punya pertanyaan seputar pengumuman ini?</p>
-                            <a href="mailto:labrpl.itats@gmail.com"
+                            <a href="mailto:labai.itats@gmail.com"
                                 class="text-sm font-bold text-blue-600 hover:underline flex items-center gap-2">
-                                <i class="far fa-envelope"></i> labrpl.itats@gmail.com
+                                <i class="far fa-envelope"></i> labai.itats@gmail.com
                             </a>
                         </div>
                     </div>

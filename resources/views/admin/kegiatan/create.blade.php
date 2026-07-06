@@ -8,7 +8,7 @@
         <div class="flex items-start justify-between">
             <div>
                 <h1 class="text-2xl font-bold tracking-tight text-zinc-900">Buat Laporan Kegiatan Baru</h1>
-                <p class="text-sm text-zinc-500 mt-1">Publikasikan report kegiatan yang telah dilaksanakan oleh Lab RPL.</p>
+                <p class="text-sm text-zinc-500 mt-1">Publikasikan report kegiatan yang telah dilaksanakan oleh Laboratorium Kecerdasan Buatan.</p>
             </div>
             <div class="flex items-center gap-2 text-xs font-medium text-zinc-500">
                 <a href="{{ route('admin.dashboard') }}" class="hover:text-zinc-900 transition-colors">Home</a>
@@ -72,7 +72,7 @@
                             <label for="lokasi" class="text-xs font-bold text-zinc-500 uppercase">Lokasi</label>
                             <input type="text" id="lokasi" name="lokasi" value="{{ old('lokasi') }}"
                                 class="flex h-10 w-full rounded-md border border-zinc-200 bg-white px-3 py-1 text-sm shadow-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-zinc-950 transition-all"
-                                placeholder="Contoh: Lab RPL, Gedung B">
+                                placeholder="Contoh: Laboratorium Kecerdasan Buatan, Gedung B">
                             @error('lokasi')
                                 <p class="text-[11px] text-rose-500 font-medium">{{ $message }}</p>
                             @enderror

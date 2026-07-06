@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Portfolio ' . $aslab->user->name . ' — Lab RPL ITATS')
+@section('title', 'Portfolio ' . $aslab->user->name . ' — Laboratorium Kecerdasan Buatan ITATS')
 
 @section('content')
 <div class="bg-white min-h-screen">

@@ -4,33 +4,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Lab RPL ITATS — Pusat Riset & Praktikum Teknik Informatika')</title>
-    <meta name="description" content="@yield('meta_description', 'Sistem Informasi Laboratorium Rekayasa Perangkat Lunak (Lab RPL) ITATS. Pusat riset, pengembangan, dan praktikum mahasiswa Teknik Informatika ITATS.')">
+    <title>@yield('title', 'Laboratorium Kecerdasan Buatan ITATS — Pusat Riset & Praktikum Teknik Informatika')</title>
+    <meta name="description" content="@yield('meta_description', 'Sistem Informasi Laboratorium Kecerdasan Buatan (Laboratorium Kecerdasan Buatan) ITATS. Pusat riset, pengembangan, dan praktikum mahasiswa Teknik Informatika ITATS.')">
     <link rel="canonical" href="{{ $canonical ?? url()->current() }}">
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="@yield('meta_type', 'website')">
     <meta property="og:url" content="{{ url()->current() }}">
-    <meta property="og:title" content="@yield('title', 'Lab RPL ITATS — Pusat Riset & Praktikum Teknik Informatika')">
-    <meta property="og:description" content="@yield('meta_description', 'Sistem Informasi Laboratorium Rekayasa Perangkat Lunak (Lab RPL) ITATS. Pusat riset, pengembangan, dan praktikum mahasiswa Teknik Informatika ITATS.')">
-    <meta property="og:image" content="@yield('meta_image', asset('image/logo-RPL.jpg'))">
+    <meta property="og:title" content="@yield('title', 'Laboratorium Kecerdasan Buatan ITATS — Pusat Riset & Praktikum Teknik Informatika')">
+    <meta property="og:description" content="@yield('meta_description', 'Sistem Informasi Laboratorium Kecerdasan Buatan (Laboratorium Kecerdasan Buatan) ITATS. Pusat riset, pengembangan, dan praktikum mahasiswa Teknik Informatika ITATS.')">
+    <meta property="og:image" content="@yield('meta_image', asset('image/logo-ai.png'))">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="{{ url()->current() }}">
-    <meta name="twitter:title" content="@yield('title', 'Lab RPL ITATS — Pusat Riset & Praktikum Teknik Informatika')">
-    <meta name="twitter:description" content="@yield('meta_description', 'Sistem Informasi Laboratorium Rekayasa Perangkat Lunak (Lab RPL) ITATS. Pusat riset, pengembangan, dan praktikum mahasiswa Teknik Informatika ITATS.')">
-    <meta name="twitter:image" content="@yield('meta_image', asset('image/logo-RPL.jpg'))">
+    <meta name="twitter:title" content="@yield('title', 'Laboratorium Kecerdasan Buatan ITATS — Pusat Riset & Praktikum Teknik Informatika')">
+    <meta name="twitter:description" content="@yield('meta_description', 'Sistem Informasi Laboratorium Kecerdasan Buatan (Laboratorium Kecerdasan Buatan) ITATS. Pusat riset, pengembangan, dan praktikum mahasiswa Teknik Informatika ITATS.')">
+    <meta name="twitter:image" content="@yield('meta_image', asset('image/logo-ai.png'))">
 
     <!-- Keywords -->
     <meta name="keywords"
-        content="Lab RPL ITATS, Rekayasa Perangkat Lunak, Praktikum Informatika, ITATS, Teknik Informatika, Pemrograman, RPL">
-    <meta name="author" content="Lab RPL ITATS">
+        content="Laboratorium Kecerdasan Buatan ITATS, Kecerdasan Buatan, Praktikum Informatika, ITATS, Teknik Informatika, Pemrograman, AI">
+    <meta name="author" content="Laboratorium Kecerdasan Buatan ITATS">
 
     @yield('meta')
 
     <!-- Favicon -->
-    <link rel="shortcut icon" href="{{ asset('image/rplmini.png') }}" type="image/x-icon">
-    <link rel="icon" href="{{ asset('image/rplmini.png') }}" type="image/x-icon">
+    <link rel="shortcut icon" href="{{ asset('image/logo-ai.png') }}" type="image/x-icon">
+    <link rel="icon" href="{{ asset('image/logo-ai.png') }}" type="image/x-icon">
 
     <!-- PWA & Apple Mobile Web Support -->
     <link rel="manifest" href="{{ asset('manifest.json') }}" crossorigin="use-credentials">
@@ -38,9 +38,9 @@
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Lab RPL">
-    <link rel="apple-touch-icon" href="{{ asset('image/rplmini.png') }}">
-    <link rel="apple-touch-startup-image" href="{{ asset('image/rplmini.png') }}">
+    <meta name="apple-mobile-web-app-title" content="Laboratorium Kecerdasan Buatan">
+    <link rel="apple-touch-icon" href="{{ asset('image/logo-ai.png') }}">
+    <link rel="apple-touch-startup-image" href="{{ asset('image/logo-ai.png') }}">
 
     <script>
         // Safer fix for standalone mode links
@@ -111,12 +111,11 @@
             <div class="flex h-24 items-center justify-between">
                 {{-- Brand --}}
                 <div class="flex items-center gap-3">
-                    <a href="/" class="inline-flex items-center gap-2" aria-label="Beranda Lab RPL">
-                        <img src="{{ asset('image/rplmini.png') }}" alt="Logo Lab RPL" width="40" height="40"
+                    <a href="/" class="inline-flex items-center gap-2" aria-label="Beranda Laboratorium Kecerdasan Buatan">
+                        <img src="{{ asset('image/logo-ai.png') }}" alt="Logo Laboratorium Kecerdasan Buatan" width="40" height="40"
                             class="h-10 w-auto object-contain">
                         <div class="leading-tight">
-                            <span class="block text-base font-semibold text-slate-900">Lab. Rekayasa Perangkat
-                                Lunak</span>
+                            <span class="block text-base font-semibold text-slate-900">Laboratorium Kecerdasan Buatan</span>
                             <span class="block text-sm text-slate-500">Teknik Informatika ITATS</span>
                         </div>
                     </a>
@@ -233,15 +232,15 @@
         <div class="max-w-7xl mx-auto px-4 py-10">
             <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
                 <div>
-                    {{-- Logo Lab RPL --}}
+                    {{-- Logo Laboratorium Kecerdasan Buatan --}}
                     <div class="mb-4">
-                        <img src="{{ asset('image/rplmini.png') }}" alt="Logo Lab RPL ITATS" width="70"
+                        <img src="{{ asset('image/logo-ai.png') }}" alt="Logo Laboratorium Kecerdasan Buatan ITATS" width="70"
                             height="70" class="rounded-lg">
                     </div>
 
-                    <h3 class="text-sm font-semibold mb-3">Lab. Rekayasa Perangkat Lunak</h3>
+                    <h3 class="text-sm font-semibold mb-3">Laboratorium Kecerdasan Buatan</h3>
                     <p class="text-sm text-slate-500">
-                        Pusat riset dan pembelajaran Rekayasa Perangkat Lunak - Institut Teknologi Adhi Tama Surabaya.
+                        Pusat riset dan pembelajaran Kecerdasan Buatan - Institut Teknologi Adhi Tama Surabaya.
                         Menciptakan inovasi untuk masa depan.
                     </p>
                 </div>
@@ -258,8 +257,8 @@
                 <div id="kontak">
                     <h3 class="text-sm font-semibold mb-3">Kontak Lab</h3>
                     <ul class="space-y-2 text-sm text-slate-500">
-                        <li>Email: lab.basprog@itats.ac.id</li>
-                        <li>Alamat: Lab G2 LCSE, ITATS. Surabaya.</li>
+                        <li>Email: lab.AI@itats.ac.id</li>
+                        <li>Alamat: Lab G1, ITATS. Surabaya.</li>
                     </ul>
                 </div>
                 <div>
@@ -275,7 +274,7 @@
 
             <div
                 class="mt-8 border-t border-slate-200 pt-6 text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-3">
-                <p>&copy; {{ date('Y') }} Lab. Rekayasa Perangkat Lunak ITATS.</p>
+                <p>&copy; {{ date('Y') }} Laboratorium Kecerdasan Buatan ITATS.</p>
                 <p>Laboratorium Teknik Informatika ITATS.</p>
             </div>
         </div>

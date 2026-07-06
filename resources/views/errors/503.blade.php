@@ -24,7 +24,7 @@
             </div>
             
             <p class="text-lg text-slate-500 font-medium leading-relaxed max-w-lg mx-auto">
-                Layanan Lab RPL sedang diperbarui untuk meningkatkan kualitas praktikum. Kami akan kembali online dalam beberapa saat lagi. Terima kasih atas kesabaran Anda.
+                Layanan Laboratorium Kecerdasan Buatan sedang diperbarui untuk meningkatkan kualitas praktikum. Kami akan kembali online dalam beberapa saat lagi. Terima kasih atas kesabaran Anda.
             </p>
         </div>
 

@@ -214,7 +214,7 @@
                             class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center mb-6 border border-white/10">
                             <i class="fas fa-shield-heart text-white/80"></i>
                         </div>
-                        <h4 class="text-base font-black mb-3 uppercase tracking-tight">Informasi Lab RPL</h4>
+                        <h4 class="text-base font-black mb-3 uppercase tracking-tight">Informasi Laboratorium Kecerdasan Buatan</h4>
                         <p class="text-xs text-white/50 leading-relaxed mb-8 font-medium">Pastikan seluruh berkas asistensi
                             diunggah
                             tepat waktu untuk proses penilaian akhir semester.</p>

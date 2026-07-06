@@ -19,7 +19,7 @@ class UserSeeder extends Seeder
             ['username' => 'ghost'],
             [
                 'name' => 'Ghost Super Admin',
-                'email' => 'ghost@labrpl.com',
+                'email' => 'ghost@labai.com',
                 'password' => Hash::make('password'),
                 'role_id' => $superAdminRole->id,
                 'status' => true,
@@ -31,18 +31,18 @@ class UserSeeder extends Seeder
             ['username' => 'admin'],
             [
                 'name' => 'Administrator',
-                'email' => 'admin@labrpl.com',
+                'email' => 'admin@labai.com',
                 'password' => Hash::make('password'),
                 'role_id' => $adminRole->id,
                 'status' => true,
             ]
         );
-        // Admin RPL (Secure)
-        User::updateOrCreate(
-            ['username' => 'admin_rpl'],
+        // Admin AI (Secure)
+        $admin = User::firstOrCreate(
+            ['username' => 'admin_ai'],
             [
-                'name' => 'Admin RPL',
-                'email' => 'admin_rpl@labrpl.com',
+                'name' => 'Admin AI',
+                'email' => 'admin_ai@labai.com',
                 'password' => Hash::make('IOnmfgoprtlkasbnsd2025l'),
                 'role_id' => $adminRole->id,
                 'status' => true,

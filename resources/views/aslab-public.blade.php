@@ -15,7 +15,7 @@
                     Asisten <span class="text-[#1a4fa0]">Laboratorium</span>
                 </h1>
                 <p class="text-lg text-slate-600 max-w-prose leading-relaxed">
-                    Kenali tim asisten laboratorium yang akan mendampingi dan membimbing anda selama kegiatan praktikum di Laboratorium Rekayasa Perangkat Lunak.
+                    Kenali tim asisten laboratorium yang akan mendampingi dan membimbing anda selama kegiatan praktikum di Laboratorium Kecerdasan Buatan.
                 </p>
                 <div class="w-16 h-1 bg-[#1a4fa0] mt-4 rounded-full"></div>
             </div>

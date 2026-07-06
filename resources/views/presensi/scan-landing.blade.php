@@ -15,7 +15,7 @@
                     <i class="fas fa-qrcode text-3xl text-white"></i>
                 </div>
                 <h2 class="mt-8 text-3xl font-black text-slate-900 uppercase tracking-tighter">SESI TERDETEKSI</h2>
-                <p class="mt-2 text-xs font-bold text-slate-400 uppercase tracking-[0.2em] italic">Lab RPL ITATS Attendance System</p>
+                <p class="mt-2 text-xs font-bold text-slate-400 uppercase tracking-[0.2em] italic">Laboratorium Kecerdasan Buatan ITATS Attendance System</p>
             </div>
 
             <div class="mt-10 bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-1 text-center">

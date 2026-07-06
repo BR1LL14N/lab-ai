@@ -46,7 +46,7 @@
                             $steps = [
                                 ['id' => 'pending', 'title' => 'Pendaftaran Terkirim', 'desc' => 'Berkas Anda telah diterima oleh sistem dan sedang menunggu antrean review admin.'],
                                 ['id' => 'shortlisted', 'title' => 'Lolos Administrasi', 'desc' => 'Selamat! Berkas Anda memenuhi kriteria awal dan masuk dalam daftar shortlist.'],
-                                ['id' => 'accepted', 'title' => 'Diterima Sebagai Aslab', 'desc' => 'Selamat bergabung! Anda telah resmi terpilih sebagai bagian dari Asisten Laboratorium RPL.'],
+                                ['id' => 'accepted', 'title' => 'Diterima Sebagai Aslab', 'desc' => 'Selamat bergabung! Anda telah resmi terpilih sebagai bagian dari Asisten Laboratorium AI.'],
                             ];
 
                             $currentStatus = $application->status;

@@ -109,7 +109,7 @@
                                     @if($penugasan->aslab)
                                         <p class="text-[9px] text-zinc-400 font-bold uppercase tracking-widest mt-1.5 leading-none">{{ $penugasan->aslab->npm }}</p>
                                     @else
-                                        <p class="text-[9px] text-zinc-400 font-bold uppercase tracking-widest mt-1.5 leading-none italic">Sistem Lab RPL</p>
+                                        <p class="text-[9px] text-zinc-400 font-bold uppercase tracking-widest mt-1.5 leading-none italic">Sistem Laboratorium Kecerdasan Buatan</p>
                                     @endif
                                 </div>
                             </div>

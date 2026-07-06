@@ -179,7 +179,7 @@
                     </div>
                 </div>
                 <p class="font-bold text-zinc-900 uppercase tracking-tight text-xl mb-1 leading-none">Memvalidasi QR...</p>
-                <p class="text-xs text-zinc-400 font-bold uppercase tracking-widest leading-none mt-3">Sistem Lab RPL ITATS</p>
+                <p class="text-xs text-zinc-400 font-bold uppercase tracking-widest leading-none mt-3">Sistem Laboratorium Kecerdasan Buatan ITATS</p>
             </div>
         </div>
     </div>
@@ -312,7 +312,7 @@
                             <div class="absolute inset-0 flex items-center justify-center"><i class="fas fa-qrcode text-2xl text-[#001f3f] animate-pulse"></i></div>
                         </div>
                         <p class="font-black text-slate-900 uppercase tracking-tight text-xl mb-2">Memvalidasi QR...</p>
-                        <p class="text-xs text-slate-400 font-bold uppercase tracking-widest">Sistem Lab RPL ITATS</p>
+                        <p class="text-xs text-slate-400 font-bold uppercase tracking-widest">Sistem Laboratorium Kecerdasan Buatan ITATS</p>
                     `;
                 }
             });

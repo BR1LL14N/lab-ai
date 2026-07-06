@@ -13,7 +13,7 @@
                 </a>
                 <h1 class="text-2xl font-bold tracking-tight text-zinc-900 uppercase">{{ $jadwal->judul_modul }}</h1>
                 <p class="text-sm text-zinc-500 mt-1 italic">
-                    {{ $jadwal->praktikum->nama_praktikum }} • Ruangan: {{ $jadwal->ruangan ?? 'LAB RPL' }}
+                    {{ $jadwal->praktikum->nama_praktikum }} • Ruangan: {{ $jadwal->ruangan ?? 'Laboratorium Kecerdasan Buatan' }}
                 </p>
             </div>
             <div class="flex items-center gap-2 text-xs font-medium text-zinc-500">

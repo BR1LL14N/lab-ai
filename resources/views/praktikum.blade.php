@@ -8,15 +8,15 @@
                 <div
                     class="inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 px-3 py-1 text-xs font-medium text-slate-500 mb-2">
                     <span class="h-2 w-2 rounded-full bg-orange-500 shadow-[0_0_8px_rgba(249,115,22,0.4)]"></span>
-                    Program Akademik • Lab RPL
+                    Program Akademik • Laboratorium Kecerdasan Buatan
                 </div>
                 <h1
                     class="text-balance text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] tracking-tight text-black">
                     Daftar <span class="text-[#1a4fa0]">Praktikum & Pelatihan</span>
                 </h1>
                 <p class="text-lg text-slate-600 max-w-prose leading-relaxed">
-                    Temukan berbagai modul praktikum yang dirancang untuk mengasah kemampuan teknis Anda dalam rekayasa
-                    perangkat lunak, mulai dari dasar pemrograman hingga arsitektur sistem kompleks.
+                    Temukan berbagai modul praktikum yang dirancang untuk mengasah kemampuan teknis Anda dalam bidang
+                    kecerdasan buatan, mulai dari dasar pemrograman hingga arsitektur sistem kompleks.
                 </p>
                 <div class="flex flex-wrap items-center justify-center gap-4 mt-2">
                     <a href="#list-praktikum"
@@ -168,7 +168,7 @@
                 <div
                     class="mt-10 pt-8 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
                     <p class="text-sm text-slate-500">Punya kendala pendaftaran?</p>
-                    <a href="mailto:labrpl.itats@gmail.com" class="text-[#1a4fa0] font-bold hover:underline">Hubungi
+                    <a href="mailto:labai.itats@gmail.com" class="text-[#1a4fa0] font-bold hover:underline">Hubungi
                         Helpdesk Lab &rarr;</a>
                 </div>
             </div>

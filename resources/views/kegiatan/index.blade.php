@@ -1,8 +1,8 @@
 @extends('layouts.app')
 
-@section('title', 'Laporan Kegiatan — Lab RPL ITATS')
-@section('meta_description', 'Arsip laporan dan dokumentasi kegiatan yang telah dilaksanakan oleh Laboratorium Rekayasa
-    Perangkat Lunak ITATS.')
+@section('title', 'Laporan Kegiatan — Laboratorium Kecerdasan Buatan ITATS')
+@section('meta_description', 'Arsip laporan dan dokumentasi kegiatan yang telah dilaksanakan oleh Laboratorium Kecerdasan
+    Buatan ITATS.')
 
 
 @section('content')
@@ -19,7 +19,7 @@
                 <div
                     class="inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 px-3 py-1 text-xs font-medium text-slate-500 mb-2">
                     <span class="h-2 w-2 rounded-full bg-blue-500 shadow-[0_0_8px_rgba(37,99,235,0.4)]"></span>
-                    Report Kegiatan • Lab RPL
+                    Report Kegiatan • Laboratorium Kecerdasan Buatan
                 </div>
 
                 <h1
@@ -28,7 +28,7 @@
                 </h1>
 
                 <p class="text-lg text-slate-600 max-w-prose leading-relaxed">
-                    Dokumentasi dan arsip kegiatan yang telah dilaksanakan oleh Laboratorium Rekayasa Perangkat Lunak ITATS,
+                    Dokumentasi dan arsip kegiatan yang telah dilaksanakan oleh Laboratorium Kecerdasan Buatan ITATS,
                     mulai dari workshop, lomba, hingga kunjungan industri.
                 </p>
 

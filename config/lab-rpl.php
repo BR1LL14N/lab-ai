@@ -2,9 +2,9 @@
 
 return [
     'kepala_lab' => [
-        'nama' => 'Septiyawan Rosetya Wardhana, S.Kom.,M.Kom.',
+        'nama' => 'Muchamad Kurniawan, S.Kom., M.Kom',
         'nip' => '123456789',
-        'jabatan' => 'Kepala Laboratorium RPL',
+        'jabatan' => 'Kepala Laboratorium Kecerdasan Buatan',
         'foto' => 'image/default-dosen.jpg',
     ],
     'kontak' => [

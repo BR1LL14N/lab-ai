@@ -21,7 +21,7 @@ class GuestVisitController extends Controller
         return response()
             ->download(
                 $path,
-                'template-rekap-tamu-lab-rpl.xlsx',
+                'template-rekap-tamu-lab-ai.xlsx',
                 ['Content-Type' => 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet']
             )
             ->deleteFileAfterSend(true);
@@ -543,7 +543,7 @@ class GuestVisitController extends Controller
             mkdir($tempDirectory, 0775, true);
         }
 
-        $path = $tempDirectory . DIRECTORY_SEPARATOR . 'template-rekap-tamu-lab-rpl-' . uniqid() . '.xlsx';
+        $path = $tempDirectory . DIRECTORY_SEPARATOR . 'template-rekap-tamu-lab-ai-' . uniqid() . '.xlsx';
 
         $headers = [
             'tanggal',
@@ -684,7 +684,7 @@ class GuestVisitController extends Controller
 
         return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
             . '<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">'
-            . '<dc:title>Template Rekap Tamu Lab RPL</dc:title><dc:creator>Lab RPL ITATS</dc:creator>'
+            . '<dc:title>Template Rekap Tamu Laboratorium Kecerdasan Buatan</dc:title><dc:creator>Laboratorium Kecerdasan Buatan ITATS</dc:creator>'
             . '<dcterms:created xsi:type="dcterms:W3CDTF">' . $now . '</dcterms:created>'
             . '</cp:coreProperties>';
     }
@@ -693,6 +693,6 @@ class GuestVisitController extends Controller
     {
         return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
             . '<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">'
-            . '<Application>Lab RPL</Application></Properties>';
+            . '<Application>Laboratorium Kecerdasan Buatan</Application></Properties>';
     }
 }

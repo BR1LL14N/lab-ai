@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Aslab - LabRPL AdminPanel</title>
+    <title>Login Aslab - Laboratorium Kecerdasan Buatan AdminPanel</title>
     <!-- Google Fonts: Inter -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <!-- FontAwesome Icons -->
@@ -22,7 +22,7 @@
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <link rel="apple-touch-icon" href="{{ asset('image/rplmini.png') }}">
+    <link rel="apple-touch-icon" href="{{ asset('image/logo-ai.png') }}">
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 
@@ -235,10 +235,10 @@
                 <div class="flex-grow flex flex-col items-center justify-center text-center relative z-10">
                     <div class="mb-5 relative">
                         <div class="absolute inset-0 bg-blue-400/20 blur-3xl rounded-full"></div>
-                        <img src="{{ asset('image/rplmini.png') }}" class="h-24 w-auto relative z-10" alt="Logo">
+                        <img src="{{ asset('image/logo-ai.png') }}" class="h-24 w-auto relative z-10" alt="Logo">
                     </div>
-                    <h2 class="text-2xl font-extrabold mb-1 tracking-tight">Laboratorium RPL</h2>
-                    <p class="text-blue-100/70 text-[10px] font-semibold uppercase tracking-[0.2em] mb-6">Sistem Informasi Rekayasa Perangkat Lunak</p>
+                    <h2 class="text-2xl font-extrabold mb-1 tracking-tight">Laboratorium AI</h2>
+                    <p class="text-blue-100/70 text-[10px] font-semibold uppercase tracking-[0.2em] mb-6">Sistem Informasi Kecerdasan Buatan</p>
                     
                     <div class="max-w-[280px]">
                         <p class="text-sm italic font-light leading-relaxed opacity-90">
@@ -277,7 +277,7 @@
                     </div>
 
                     <h1 class="text-2xl font-bold text-slate-900 mb-1">Login Aslab</h1>
-                    <p class="text-slate-500 text-xs leading-relaxed">Sistem Informasi Laboratorium Rekayasa Perangkat Lunak - ITATS</p>
+                    <p class="text-slate-500 text-xs leading-relaxed">Sistem Informasi Laboratorium Kecerdasan Buatan - ITATS</p>
                 </div>
 
                 <form action="{{ route('login.aslab.post') }}" method="POST" class="flex-grow">
@@ -343,7 +343,7 @@
                  <span>Pusat Bantuan</span>
              </div>
              <p class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.3em]">
-                 &copy; {{ date('Y') }} LabRPL TEKNIK INFORMATIKA ITATS
+                 &copy; {{ date('Y') }} Laboratorium Kecerdasan Buatan TEKNIK INFORMATIKA ITATS
              </p>
         </div>
     </div>

@@ -776,7 +776,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 steps: [
                     {
                         title: '✨ Selamat Datang!',
-                        intro: 'Mari kita mulai perjalanan akademis Anda di Laboratorium RPL. Ini adalah panduan singkat dashboard Anda.'
+                        intro: 'Mari kita mulai perjalanan akademis Anda di Laboratorium AI. Ini adalah panduan singkat dashboard Anda.'
                     },
                     {
                         element: document.querySelector('#tour-step-1'),

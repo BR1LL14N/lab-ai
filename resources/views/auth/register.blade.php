@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daftar Akun - LabRPL</title>
+    <title>Daftar Akun - Laboratorium Kecerdasan Buatan</title>
     <!-- Font Inter -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
         rel="stylesheet">
@@ -23,8 +23,8 @@
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <link rel="apple-touch-icon" href="{{ asset('image/logo-RPL.jpg') }}">
-    <link rel="apple-touch-startup-image" href="{{ asset('image/logo-RPL.jpg') }}">
+    <link rel="apple-touch-icon" href="{{ asset('image/logo-ai.png') }}">
+    <link rel="apple-touch-startup-image" href="{{ asset('image/logo-ai.png') }}">
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 
@@ -234,15 +234,15 @@
         <div class="text-center lg:text-left space-y-8 animate-fade h-full flex flex-col justify-center">
             <div class="flex justify-center lg:justify-start">
                 <div class="p-4 bg-white rounded-2xl border border-zinc-200 shadow-sm inline-block">
-                    <img src="{{ asset('image/logo-RPL.jpg') }}" class="h-24 w-auto object-contain" alt="Logo">
+                    <img src="{{ asset('image/logo-ai.png') }}" class="h-24 w-auto object-contain" alt="Logo">
                 </div>
             </div>
             <div class="space-y-4">
                 <h1 class="text-3xl lg:text-5xl font-bold tracking-tight text-zinc-900 leading-tight">
-                    Laboratorium <br class="hidden lg:block"> Rekayasa Perangkat Lunak
+                    Laboratorium <br class="hidden lg:block"> Kecerdasan Buatan
                 </h1>
                 <p class="text-sm text-zinc-500 mt-2 max-w-sm mx-auto lg:mx-0">
-                    Sistem Informasi Terintegrasi Laboratorium Rekayasa Perangkat Lunak - ITATS
+                    Sistem Informasi Terintegrasi Laboratorium Kecerdasan Buatan - ITATS
                 </p>
 
                 <div class="hidden lg:flex items-center gap-4 pt-8">
@@ -484,7 +484,7 @@
                     <span>Kembali ke Halaman Utama</span>
                 </a>
                 <p class="text-center text-[11px] font-bold text-zinc-300 uppercase tracking-[0.2em] mt-12 mb-4">
-                    &copy; {{ date('Y') }} LabRPL TEKNIK INFORMATIKA ITATS
+                    &copy; {{ date('Y') }} Laboratorium Kecerdasan Buatan TEKNIK INFORMATIKA ITATS
                 </p>
             </div>
         </div>

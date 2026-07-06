@@ -1,6 +1,6 @@
 @extends('layouts.app')
-@section('title', 'Beranda | Lab RPL ITATS — Rekayasa Perangkat Lunak')
-@section('meta_description', 'Beranda resmi Laboratorium Rekayasa Perangkat Lunak (Lab RPL) ITATS. Akses pendaftaran praktikum, asisten lab, dan dokumentasi kegiatan Teknik Informatika ITATS.')
+@section('title', 'Beranda | Laboratorium Kecerdasan Buatan ITATS — Kecerdasan Buatan')
+@section('meta_description', 'Beranda resmi Laboratorium Kecerdasan Buatan (Laboratorium Kecerdasan Buatan) ITATS. Akses pendaftaran praktikum, asisten lab, dan dokumentasi kegiatan Teknik Informatika ITATS.')
 @section('meta')
 <script type="application/ld+json">
 {
@@ -10,8 +10,8 @@
       "@@type": "WebSite",
       "@@id": "{{ url('/') }}/#website",
       "url": "{{ url('/') }}",
-      "name": "Lab RPL ITATS",
-      "description": "Laboratorium Rekayasa Perangkat Lunak Teknik Informatika ITATS",
+      "name": "Laboratorium Kecerdasan Buatan ITATS",
+      "description": "Laboratorium Kecerdasan Buatan Teknik Informatika ITATS",
       "publisher": {
         "@@id": "{{ url('/') }}/#organization"
       },
@@ -20,11 +20,11 @@
     {
       "@@type": "EducationalOrganization",
       "@@id": "{{ url('/') }}/#organization",
-      "name": "Lab Rekayasa Perangkat Lunak ITATS",
+      "name": "Laboratorium Kecerdasan Buatan ITATS",
       "url": "{{ url('/') }}",
       "logo": {
         "@@type": "ImageObject",
-        "url": "{{ asset('image/logo-RPL.png') }}"
+        "url": "{{ asset('image/logo-ai.png') }}"
       },
       "address": {
         "@@type": "PostalAddress",
@@ -54,12 +54,12 @@
                     Inovatif • Terstandarisasi • Profesional
                 </div>
                 <h1 class="text-balance text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] tracking-tight">
-                    <span class="text-black">Lab. Rekayasa</span> <br>
-                    <span class="text-[#1a4fa0]">Perangkat Lunak</span>
+                    <span class="text-black">Lab. Kecerdasan</span> <br>
+                    <span class="text-[#1a4fa0]">Buatan</span>
                 </h1>
                 <p class="text-lg text-slate-600 max-w-prose leading-relaxed">
-                    Laboratorium yang mengampu praktikum Pemrograman Terstruktur, Struktur Data, dan Basis Data untuk
-                    mencetak praktikan yang kompeten dalam pengembangan perangkat lunak di ITATS.
+                    Laboratorium yang mengampu praktikum Pemrograman Berorientasi Objek dan Struktur Data untuk
+                    mencetak praktikan yang kompeten dalam pengembangan kecerdasan buatan di ITATS.
                 </p>
                 <div class="flex flex-wrap items-center gap-4 mt-2">
                     <a href="{{ route('portal-tamu.index') }}"
@@ -140,11 +140,11 @@
             <div
                 class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent z-10 opacity-60 group-hover:opacity-40 transition-opacity">
             </div>
-            <img src="{{ asset('image/praktikum1.jpg') }}" alt="Lab RPL ITATS Visual"
+            <img src="{{ asset('image/praktikum1.jpg') }}" alt="Laboratorium Kecerdasan Buatan ITATS Visual"
                 class="w-full h-[300px] md:h-[450px] object-cover transition-transform duration-700 group-hover:scale-105">
             <div class="absolute bottom-10 left-10 z-20">
-                <h4 class="text-white text-2xl font-bold">Lab RPL ITATS</h4>
-                <p class="text-white/80 text-sm">Laboratorium untuk Masa Depan Digital Anda.</p>
+                <h4 class="text-white text-2xl font-bold">Laboratorium Kecerdasan Buatan ITATS</h4>
+                <p class="text-white/80 text-sm">Laboratorium untuk Masa Depan Cerdas Anda.</p>
             </div>
         </div>
     </section>
@@ -153,7 +153,7 @@
         <div class="flex flex-col md:flex-row justify-between items-end mb-10 gap-4 text-center md:text-left">
             <div>
                 <h2 class="text-3xl font-extrabold text-slate-900">Akses Cepat</h2>
-                <p class="text-slate-500 mt-2">Layanan utama Sistem Informasi Laboratorium RPL.</p>
+                <p class="text-slate-500 mt-2">Layanan utama Sistem Informasi Laboratorium AI.</p>
             </div>
             @guest
                 <a href="{{ route('login.praktikan') }}" class="text-primary font-bold hover:underline flex items-center gap-2">
@@ -237,9 +237,12 @@
                                 <img src="{{ asset('storage/' . $k->gambar) }}"
                                     class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
                             @else
-                                <div class="w-full h-full bg-slate-50 flex items-center justify-center text-slate-300">
-                                    <i class="fas fa-camera text-4xl"></i>
-                                </div>
+                                @php
+                                    $fallbackImages = ['image/LAB1.jpg', 'image/LAB2.jpg', 'image/LAB4.jpg'];
+                                    $fallbackImg = $fallbackImages[$loop->index % count($fallbackImages)];
+                                @endphp
+                                <img src="{{ asset($fallbackImg) }}"
+                                    class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
                             @endif
                         </div>
                         <div class="p-8 flex flex-col flex-1">
@@ -273,54 +276,54 @@
                 <div class="grid grid-cols-2 gap-4">
                     <div class="space-y-4 pt-10">
                         <div class="aspect-square rounded-3xl overflow-hidden shadow-2xl shadow-blue-900/10 group">
-                            <img src="{{ asset('image/LAB1.jpg') }}" alt="Lab RPL 1"
+                            <img src="{{ asset('image/lab_ai1.png') }}" alt="Laboratorium Kecerdasan Buatan 1"
                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
                         </div>
                         <div class="aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl shadow-blue-900/10 group">
-                            <img src="{{ asset('image/LAB2.jpg') }}" alt="Lab RPL 2"
+                            <img src="{{ asset('image/lab_ai2.png') }}" alt="Laboratorium Kecerdasan Buatan 2"
                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
                         </div>
                     </div>
                     <div class="space-y-4">
                         <div class="aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl shadow-blue-900/10 group">
-                            <img src="{{ asset('image/LAB4.jpg') }}" alt="Lab RPL 3"
+                            <img src="{{ asset('image/lab_ai3.png') }}" alt="Laboratorium Kecerdasan Buatan 3"
                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
                         </div>
                         <div class="aspect-square rounded-3xl bg-white border border-slate-200 p-10 shadow-2xl shadow-blue-900/5 flex items-center justify-center group">
-                            <img src="{{ asset('image/logo-RPL.png') }}" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" alt="Logo RPL">
+                            <img src="{{ asset('image/logo-ai.png') }}" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" alt="Logo AI">
                         </div>
                     </div>
                 </div>
             </div>
             <div class="order-1 lg:order-2">
                 <div class="text-primary font-bold tracking-widest uppercase text-sm mb-4">Tentang Laboratorium</div>
-                <h2 class="text-4xl font-extrabold text-slate-900 mb-6 leading-tight">Membangun Fondasi <br> Perangkat
-                    Lunak
-                    Berkualitas</h2>
+                <h2 class="text-4xl font-extrabold text-slate-900 mb-6 leading-tight">Membangun Masa Depan <br> Kecerdasan
+                    Buatan
+                </h2>
                 <div class="space-y-4 text-slate-600 leading-relaxed">
-                    <p>Laboratorium Rekayasa Perangkat Lunak (RPL) ITATS didedikasikan untuk mengampu mata kuliah praktikum
-                        Pemrograman Terstruktur, Struktur Data, dan Basis Data demi membangun pondasi teknis yang kuat bagi mahasiswa.</p>
-                    <p>Kami memfokuskan pada penguasaan logika pemrograman, efisiensi algoritma, dan manajemen basis data yang terintegrasi untuk menjamin kualitas pemahaman mahasiswa dalam rekayasa perangkat lunak.</p>
+                    <p>Laboratorium Kecerdasan Buatan (AI) ITATS didedikasikan untuk mengampu mata kuliah praktikum
+                        Pemrograman Berorientasi Objek dan Struktur Data demi membangun pondasi teknis yang kuat bagi mahasiswa dalam bidang AI.</p>
+                    <p>Kami memfokuskan pada pengembangan model machine learning, deep learning (ANN, CNN, RNN), pengolahan citra (computer vision), pemrosesan bahasa alami (NLP), serta implementasi AI di bidang medis dan industri.</p>
                 </div>
                 <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-8 border-t border-slate-200 pt-10">
                     <div>
-                        <div class="text-primary font-bold text-xl">Visi</div>
-                        <p class="text-sm text-slate-500 mt-2 leading-relaxed">Menjadi laboratorium unggulan dalam pembentukan kemampuan fundamental rekayasa perangkat lunak melalui penguasaan algoritma dan basis data yang kompetitif bagi mahasiswa ITATS.</p>
+                        <div class="text-primary font-bold text-xl">Fokus Kajian</div>
+                        <p class="text-sm text-slate-500 mt-2 leading-relaxed">Pengembangan model prediktif saraf tiruan (deep learning), optimasi digitalisasi industri dengan AI, penerapan data science pada data medis, hingga teknologi tepat guna berbasis pengabdian masyarakat.</p>
                     </div>
                     <div>
-                        <div class="text-primary font-bold text-xl">Misi</div>
+                        <div class="text-primary font-bold text-xl">Misi & Riset Utama</div>
                         <ul class="text-sm text-slate-500 mt-2 space-y-2">
                             <li class="flex gap-2">
                                 <span class="text-primary font-bold">•</span>
-                                <span>Menyelenggarakan praktikum Pemrograman Terstruktur, Struktur Data, dan Basis Data yang berkualitas.</span>
+                                <span>Riset Natural Language Processing (NLP) & Large Language Models.</span>
                             </li>
                             <li class="flex gap-2">
                                 <span class="text-primary font-bold">•</span>
-                                <span>Membekali mahasiswa dengan kemampuan logika pemrograman yang kuat dan optimasi struktur data.</span>
+                                <span>Pengembangan sistem Computer Vision (pengenalan objek & wajah).</span>
                             </li>
                             <li class="flex gap-2">
                                 <span class="text-primary font-bold">•</span>
-                                <span>Mencetak praktikan yang kompeten dan siap menghadapi tantangan industri.</span>
+                                <span>Menyelenggarakan praktikum PBO & Struktur Data yang terintegrasi AI.</span>
                             </li>
                         </ul>
                     </div>

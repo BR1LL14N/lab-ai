@@ -389,7 +389,7 @@ class PresensiController extends Controller
 
         // Load logos and convert to base64
         $itatsLogoPath = public_path('image/logo-itats-biru.jpg');
-        $rplLogoPath = public_path('image/rplmini.png');
+        $rplLogoPath = public_path('image/logo-ai.png');
         
         $itatsLogo = "";
         $rplLogo = "";

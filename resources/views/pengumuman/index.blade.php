@@ -1,8 +1,8 @@
 @extends('layouts.app')
 
-@section('title', 'Daftar Pengumuman — Lab RPL ITATS')
+@section('title', 'Daftar Pengumuman — Laboratorium Kecerdasan Buatan ITATS')
 @section('meta_description',
-    'Kumpulan berita dan pengumuman terbaru seputar Laboratorium Rekayasa Perangkat Lunak
+    'Kumpulan berita dan pengumuman terbaru seputar Laboratorium Kecerdasan Buatan
     ITATS.')
 
 
@@ -20,7 +20,7 @@
                 <div
                     class="inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 px-3 py-1 text-xs font-medium text-slate-500 mb-2">
                     <span class="h-2 w-2 rounded-full bg-blue-500 shadow-[0_0_8px_rgba(37,99,235,0.4)]"></span>
-                    Update Terkini • Lab RPL
+                    Update Terkini • Laboratorium Kecerdasan Buatan
                 </div>
 
                 <h1
@@ -30,7 +30,7 @@
 
                 <p class="text-lg text-slate-600 max-w-prose leading-relaxed">
                     Ikuti perkembangan terbaru mengenai jadwal praktikum, kegiatan laboratorium, dan informasi penting
-                    lainnya untuk seluruh praktikan Lab RPL ITATS.
+                    lainnya untuk seluruh praktikan Laboratorium Kecerdasan Buatan ITATS.
                 </p>
 
                 <div class="flex flex-wrap items-center justify-center gap-4 mt-2">
@@ -178,7 +178,7 @@
                         </p>
                     </div>
                     <div class="shrink-0 flex translate-y-2">
-                        <a href="mailto:labrpl.itats@gmail.com"
+                        <a href="mailto:labai.itats@gmail.com"
                             class="inline-flex items-center gap-4 bg-white text-slate-900 px-10 py-5 rounded-2xl font-bold hover:bg-blue-50 transition-all hover:scale-105 shadow-xl">
                             Hubungi Helpdesk Lab
                             <i class="fas fa-external-link-alt text-xs opacity-40"></i>

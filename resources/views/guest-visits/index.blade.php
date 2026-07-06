@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Portal Tamu | Lab RPL ITATS')
-@section('meta_description', 'Portal tamu Lab RPL ITATS untuk mencatat check-in dan checkout pengunjung laboratorium.')
+@section('title', 'Portal Tamu | Laboratorium Kecerdasan Buatan ITATS')
+@section('meta_description', 'Portal tamu Laboratorium Kecerdasan Buatan ITATS untuk mencatat check-in dan checkout pengunjung laboratorium.')
 
 @section('content')
     @php
@@ -20,7 +20,7 @@
                                 Buku Tamu Digital
                             </div>
                             <h1 class="mt-5 text-4xl font-black leading-tight tracking-tight">
-                                Portal Tamu<br>Lab RPL
+                                Portal Tamu<br>Laboratorium Kecerdasan Buatan
                             </h1>
                             <p class="mt-3 text-sm leading-relaxed text-emerald-50">
                                 Silakan check-in saat masuk. Untuk keluar, buka daftar check-in aktif lalu pilih record kunjungan Anda.

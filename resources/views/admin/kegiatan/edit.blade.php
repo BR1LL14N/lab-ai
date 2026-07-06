@@ -76,7 +76,7 @@
                             <input type="text" id="lokasi" name="lokasi"
                                 value="{{ old('lokasi', $kegiatan->lokasi) }}"
                                 class="flex h-10 w-full rounded-md border border-zinc-200 bg-white px-3 py-1 text-sm shadow-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-zinc-950 transition-all"
-                                placeholder="Contoh: Lab RPL, Gedung B">
+                                placeholder="Contoh: Laboratorium Kecerdasan Buatan, Gedung B">
                             @error('lokasi')
                                 <p class="text-[11px] text-rose-500 font-medium">{{ $message }}</p>
                             @enderror

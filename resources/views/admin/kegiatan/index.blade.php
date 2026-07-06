@@ -8,7 +8,7 @@
         <div class="flex items-start justify-between">
             <div>
                 <h1 class="text-2xl font-bold tracking-tight text-zinc-900">Laporan Kegiatan Lab</h1>
-                <p class="text-sm text-zinc-500 mt-1">Kelola artikel report kegiatan yang telah dilaksanakan oleh Lab RPL.
+                <p class="text-sm text-zinc-500 mt-1">Kelola artikel report kegiatan yang telah dilaksanakan oleh Laboratorium Kecerdasan Buatan.
                 </p>
             </div>
             <div class="flex items-center gap-2 text-xs font-medium text-zinc-500">
