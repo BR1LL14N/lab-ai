@@ -42,6 +42,7 @@ Route::get('/tentang', [WelcomeController::class, 'about'])->name('about');
 Route::get('/praktikum', [WelcomeController::class, 'praktikum'])->name('praktikum.public');
 Route::get('/aslab', [WelcomeController::class, 'aslab'])->name('aslab.public');
 Route::get('/struktur-organisasi', [WelcomeController::class, 'organization'])->name('organization');
+Route::view('/sop', 'sop')->name('sop');
 Route::get('/pengumuman', [WelcomeController::class, 'pengumuman'])->name('pengumuman.public');
 Route::get('/pengumuman/{slug}', [WelcomeController::class, 'pengumumanDetail'])->name('pengumuman.show');
 Route::get('/kegiatan', [WelcomeController::class, 'kegiatan'])->name('kegiatan.public');

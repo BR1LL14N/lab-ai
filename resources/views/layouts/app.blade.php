@@ -129,6 +129,7 @@
                             ['label' => 'Tentang', 'href' => '/tentang'],
                             ['label' => 'Struktur Organisasi', 'href' => '/struktur-organisasi'],
                             ['label' => 'Praktikum', 'href' => '/praktikum'],
+                            ['label' => 'SOP', 'href' => '/sop'],
                             ['label' => 'Kegiatan', 'href' => '/kegiatan'],
                             ['label' => 'Pengumuman & Berita', 'href' => '/pengumuman'],
                         ];
